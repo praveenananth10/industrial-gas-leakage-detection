@@ -68,7 +68,7 @@ The project is developed and simulated using Wokwi.
 
 ## Simulation
 
-**Wokwi Project:** [Add your Wokwi project link here]
+**Wokwi Project:** [https://wokwi.com/projects/483174154660193281]
 
 ## Project Status
 
